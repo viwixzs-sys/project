@@ -1,0 +1,117 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f4f7f4;
+    color: #2c3e50;
+    scroll-behavior: smooth;
+    font-size: 1.15rem;
+    line-height: 1.6;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.container-custom {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 25px;
+}
+
+.hero-banner {
+    height: 85vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.navbar {
+    background-color: #198754 !important;
+    padding: 10px 0;
+}
+
+.navbar-brand {
+    font-weight: 400;
+    font-size: 1.3rem;
+}
+
+.nav-link {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    color: #83e4ae !important;
+}
+
+.nav-link:hover {
+    color: #ffffff !important;
+}
+
+.indent {
+    text-indent: 40px;
+}
+
+.vit-circle {
+    min-width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.shadow-lg {
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.1) !important;
+}
+
+.rounded-5 {
+    border-radius: 2rem !important;
+}
+
+.full-img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+#avoti a {
+    display: block;
+    padding: 10px 20px;
+    background: white;
+    border-radius: 50px;
+    transition: 0.3s;
+    text-decoration: none;
+    color: #2c3e50;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+#avoti a:hover {
+    background: #e9f5ee;
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .hero-banner {
+        height: 60vh;
+    }
+    .display-1 {
+        font-size: 2.8rem;
+    }
+    .border-end {
+        border-right: none !important;
+        border-bottom: 1px solid rgba(255,255,255,0.2) !important;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+}
